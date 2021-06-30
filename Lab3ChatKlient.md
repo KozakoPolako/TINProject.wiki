@@ -1,0 +1,1 @@
+JSowy klient aplikacji, który uruchamiany w przeglądarce. Służy do nawiązywania połączenia z działającym serwerem. 
