@@ -1,0 +1,1 @@
+[Opis jak dokonać włączenia projektu, opisane w pliki readme. Do włączenia projektu wymagane jest wcześniejsze zainstalowanie dockera i node.js.](https://github.com/KozakoPolako/TINProject/#readme)
