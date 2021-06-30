@@ -1,1 +1,2 @@
-JSowy klient aplikacji, który uruchamiany w przeglądarce. Służy do nawiązywania połączenia z działającym serwerem. 
+Klient aplikacji, który uruchamiany w przeglądarce. Służy do nawiązywania połączenia z działającym serwerem. 
+Zbudowany jest z wykorzystaniem HTML, CSS, a obsługa akcji jest robiona za pośrednictwem javascriptu.
