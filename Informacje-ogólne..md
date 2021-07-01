@@ -6,6 +6,5 @@ Użytkownik, aby skorzystać z aplikacji, domyślnie korzysta z przeglądarki.
 
 Użyte technologie:
 Czat - SignalR.
-Połączenie głosowe - WebRTC
 Baza danych, w której przechowujemy wiadomości, loginy, hasła i składy poszczególnych grup.
 Sama baza jest bazą no-sql, MongoDB, która stawiana jest z pomocą dockera.
